@@ -1,1 +1,0 @@
-[NLNOG Camp website](https://nlnog.net/nlnog-camp-2018/)
