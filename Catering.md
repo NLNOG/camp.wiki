@@ -1,3 +1,3 @@
 Welcome to the NLNOG camp wiki!
 
-Here we'll organise the camp.
+Here we'll organise the food/bbq.
