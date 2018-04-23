@@ -1,6 +1,6 @@
 # Welcome to the NLNOG Camp 2018 wiki!
 
-Here we try and organise the NLNOG Camp event.
+Here we organise the NLNOG Camp event.
 
 ## Details:
 
