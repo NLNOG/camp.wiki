@@ -25,3 +25,6 @@ Experimental: use outboundonly / outboundonly to only allow outbound traffic fro
 
 ## Wired
 In the workshop/lecture tents there will be wired connectivity as well (1Gbit/s copper with 802.3af/802.3at). If your tent needs a wired uplink, feel free to plug in. 
+
+# Stats!
+There will be stats; link to dashboard to be published here.
