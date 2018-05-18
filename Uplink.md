@@ -1,11 +1,11 @@
-# Uplink
+# Camp Uplink
 Signet is the provider for the camping site (via EuroFiber). Both Signet and EuroFiber have agreed to upgrade the connection to 1Gbit/s.
 
 We're planning to setup a BGP session with Signet and announce IPv6/IPv4 space.
 
 EventInfra will be deploying the local network infrastructure (contact on IRC: AK47).
 
-# Getting uplink as visitor
+# Getting uplink as an visitor
 On the camp site you can get uplink via these methods:
 
 ## WiFi
