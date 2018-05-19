@@ -5,7 +5,7 @@ We're planning to setup a BGP session with Signet and announce IPv6/IPv4 space.
 
 EventInfra will be deploying the local network infrastructure (contact on IRC: AK47).
 
-# Getting uplink as an visitor
+# Getting uplink as a visitor
 On the camp site you can get uplink via these methods:
 
 ## WiFi
