@@ -1,5 +1,5 @@
 # Camp Uplink
-Signet is the provider for the camping site (via EuroFiber). Both Signet and EuroFiber have agreed to upgrade the connection to 1Gbit/s.
+Signet is the provider for the camping site. Signet agreed to upgrade the connection to 200 mbit/s.
 
 We're planning to setup a BGP session with Signet and announce IPv6/IPv4 space.
 
